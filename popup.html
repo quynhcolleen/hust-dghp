@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tự động đánh giá học phần HUST</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      .logo {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      img {
+        width: 40px;
+        border: solid 1px black;
+      }
+      h2 {
+        text-align: center;
+      }
+      .credit {
+        font-size: 16px;
+        text-align: center;
+      }
+      body {
+        font-family: Inter, sans-serif;
+        width: 300px;
+        padding: 10px;
+        background-color: white;
+      }
+      input {
+        width: 100%;
+        padding: 6px;
+        margin-bottom: 10px;
+      }
+      .tutorial {
+        font-size: 14px;
+        text-align: center;
+        margin-bottom: -2px;
+      }
+      button {
+        width: 100%;
+        padding: 6px;
+        cursor: pointer;
+      }
+      #run {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="logo">
+      <img src="bk.png" alt="Logo" />
+    </div>
+    <h2>Đánh giá học phần HUST</h2>
+    <p class="credit">Made by: Colleen Hoàng ET1-07</p>
+    <input id="score" type="number" placeholder="Nhập số điểm (0–4)" />
+    <button id="run">OK</button>
+    <p class="tutorial">Hãy ấn OK mỗi lần trang reload.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>
